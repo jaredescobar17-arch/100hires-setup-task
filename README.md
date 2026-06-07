@@ -23,7 +23,7 @@ Marketing Specialist role at 100Hires.
 
 ## Issues & How I Solved Them
  No major issues during installation. Both extensions activated correctly after restarting Cursor.
-Just addapting to cursor 
+Simply adapting to the cursor
 
 
 ## Reflection
